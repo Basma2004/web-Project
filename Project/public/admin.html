@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <div class="logo">
+        <a href="home.html">
+          <img src="assets/logo/logo2.jpg" alt="Smart Library Logo">
+        </a>
+        <span class="logo-text">Smart Library</span>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-icon" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+      <div class="container">
+        <h1 class="admin-title">Admin Dashboard</h1>
+        <p class="admin-subtitle">Manage all library books and their statuses.</p>
+
+        <!-- كل الكتب -->
+        <div class="books-list">
+
+          <!-- كتاب متاح -->
+          <div class="book-card available">
+            <h3 class="book-title">To Kill a Mockingbird</h3>
+            <p class="book-author">by Harper Lee</p>
+            <p class="status"><strong>Status:</strong> <span class="status-available">Available</span></p>
+            <div class="book-actions">
+              <button class="issue-btn" onclick="alert('Book issued to member!')">
+                Issue Book
+              </button>
+            </div>
+          </div>
+
+          <!-- كتاب مستعار -->
+          <div class="book-card issued">
+            <h3 class="book-title">Atomic Habits</h3>
+            <p class="book-author">by James Clear</p>
+            <p><strong>Borrowed by:</strong> Sara Ali</p>
+            <p><strong>Due Date:</strong> 19 Nov 2025</p>
+            <p class="status"><strong>Status:</strong> <span class="status-issued">Issued</span></p>
+            <div class="book-actions">
+              <button class="return-btn" onclick="alert('Book returned successfully!')">
+                Mark as Returned
+              </button>
+            </div>
+          </div>
+
+          <!-- كتاب محجوز -->
+          <div class="book-card reserved">
+            <h3 class="book-title">The Alchemist</h3>
+            <p class="book-author">by Paulo Coelho</p>
+            <p><strong>Reserved by:</strong> Ahmed Mohamed</p>
+            <p><strong>Pickup Deadline:</strong> 22 Nov 2025</p>
+            <p class="status"><strong>Status:</strong> <span class="status-reserved">Reserved</span></p>
+            <div class="book-actions">
+              <button class="issue-btn" onclick="alert('Book issued to Ahmed!')">
+                Issue to Member
+              </button>
+              <button class="cancel-btn" onclick="alert('Reservation canceled!')">
+                Cancel Reservation
+              </button>
+            </div>
+          </div>
+
+          <!-- كتاب متأخر -->
+          <div class="book-card reserved overdue">
+            <h3 class="book-title">1984</h3>
+            <p class="book-author">by George Orwell</p>
+            <p><strong>Reserved by:</strong> Omar Khalid</p>
+            <p><strong>Pickup Deadline:</strong> 17 Nov 2025</p>
+            <p class="status"><strong>Status:</strong> <span class="status-overdue">Overdue</span></p>
+            <div class="fine-notice">
+              <p><strong>Fine:</strong> $5.00</p>
+            </div>
+            <div class="book-actions">
+              <button class="pay-btn" onclick="window.location.href='payfine.html'">
+                Process Payment
+              </button>
+              <button class="cancel-btn" onclick="alert('Reservation expired!')">
+                Expire Reservation
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2025 Smart Library. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

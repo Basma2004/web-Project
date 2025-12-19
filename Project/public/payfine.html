@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library | Pay Fine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- الغلاف العام -->
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="assets/logo/logo2.jpg" alt="Smart Library Logo">
+        </a>
+        <span class="logo-text">Smart Library</span>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-icon" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- ✅ المحتوى الرئيسي (ضروري لـ Sticky Footer) -->
+    <main class="main-content">
+      <div class="container">
+        <h1 class="pay-title">Pay Fine</h1>
+
+        <div class="pay-container">
+          <h2 class="details-heading">Book Title</h2>
+          <p class="reserve-text">Fine Amount: $10</p>
+
+          <input type="text" class="input-field" placeholder="Card Number">
+          <input type="text" class="input-field" placeholder="Card Holder Name">
+          <input type="text" class="input-field" placeholder="Expiry Date (MM/YY)">
+          <input type="text" class="input-field" placeholder="CVV">
+
+          <button class="pay-btn" onclick="window.location.href='admin.html'">
+            Back to Dashboard
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2025 Smart Library. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library | Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="assets/logo/logo2.jpg" alt="Smart Library Logo">
+        </a>
+        <span class="logo-text">Smart Library</span>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-icon" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+      <div class="container">
+        <h1 class="reserve-title">Book Reservation</h1>
+
+        <div class="reserve-container">
+          <h2 class="book-title">The Alchemist</h2>
+          <p class="book-author">by Paulo Coelho</p>
+          <p class="reserve-text"><strong>Reserved by:</strong> Ahmed Mohamed</p>
+          <p class="reserve-text"><strong>Reservation Date:</strong> 15 Nov 2025</p>
+          <p class="reserve-text"><strong>Pickup Deadline:</strong> 22 Nov 2025</p>
+          
+          <!-- حالة الحجز -->
+          <p class="status"><strong>Status:</strong> <span class="status-overdue">Overdue</span></p>
+          
+          <!-- الغرامة (تظهر فقط لو في تأخير) -->
+          <div class="fine-section">
+            <p class="fine-amount"><strong>Fine Amount:</strong> <span class="amount">$7.00</span></p>
+          </div>
+
+          <!-- الأزرار -->
+          <div class="button-group">
+            <button class="pay-btn" onclick="window.location.href='payfine.html'">
+              Pay Fine
+            </button>
+            <button class="cancel-btn" onclick="alert('Reservation canceled successfully!')">
+              Cancel Reservation
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2025 Smart Library. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

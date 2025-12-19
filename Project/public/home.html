@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <div class="logo">
+        <a href="home.html">
+          <img src="assets/logo/logo2.jpg" alt="Smart Library Logo">
+        </a>
+        <span class="logo-text">Smart Library</span>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="home.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-icon" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main class="main-content"> 
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h2 class="heading">Welcome to Smart Library</h2>
+          <p>Search, reserve, borrow and manage books easily.</p>
+
+          <!-- Buttons: Explore Services + Login/Register -->
+          <div class="hero-buttons button-group">
+            
+            <a href="services.html" class="btn-primary">Explore Services</a>
+            <a href="login.html" class="btn-outline">Login</a>
+            <a href="register.html" class="btn-outline">Register</a>
+          </div>
+
+          <div class="hero-image">
+            <img src="assets/image/Screenshot 2025-11-18 135950.png" alt="Smart Library Software">
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED BOOKS -->
+      <section class="featured-books">
+        <div class="container">
+          <h2 class="section-title">Featured Books</h2>
+          <div class="books-grid">
+            <div class="book-card">
+              <img src="assets/image/Atomic.jpg" alt="Atomic Habits Cover">
+              <h3>Atomic Habits</h3>
+              <p>James Clear</p>
+              <a href="book-details.html" class="btn-primary">View Details</a>
+            </div>
+            <div class="book-card">
+              <img src="assets/image/aibegg.jpg" alt="Book Cover">
+              <h3>AI for Beginners</h3>
+              <p>Aisha Khan</p>
+              <a href="book-details.html" class="btn-primary">View Details</a>
+            </div>
+            <div class="book-card">
+              <img src="assets/image/cleancode.jpg" alt="Book Cover">
+              <h3>Clean Code Principles</h3>
+              <p>Robert Martin</p>
+              <a href="book-details.html" class="btn-primary">View Details</a>
+            </div>
+            <!-- أضف كروت إضافية حسب الحاجة -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2025 Smart Library. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

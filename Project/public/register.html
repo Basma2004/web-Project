@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library | Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/logo/logo2.jpg" alt="Logo">
+        <span class="logo-text">Smart Library</span>
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+        <li><a href="register.html" class="nav-link active">Register</a></li>
+      </ul>
+    </nav>
+    <div class="menu-icon">&#9776;</div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" style="min-height:70vh;">
+    <div class="hero-content">
+      <h1 class="heading">Create Your Account</h1>
+      <p>Join Smart Library to explore our services</p>
+    </div>
+  </section>
+
+  <!-- REGISTER FORM -->
+  <div class="login-container">
+    <h2 class="login-title">Register</h2>
+
+    <form id="registerForm">
+      <input type="text" id="fullName" class="login-input" placeholder="Full Name" required>
+      <input type="email" id="email" class="login-input" placeholder="Email" required>
+      <input type="password" id="password" class="login-input" placeholder="Password" required>
+      <select id="role" class="login-input" required>
+        <option value="">Select Role</option>
+        <option value="Member">Member</option>
+        <option value="Librarian">Librarian</option>
+        <option value="Admin">Admin</option>
+      </select>
+      <button type="submit" class="login-btn">Register</button>
+    </form>
+
+    <p id="message" class="error"></p>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    &copy; 2025 Smart Library. All rights reserved.
+  </footer>
+
+  <script src="register.js"></script>
+</body>
+</html>

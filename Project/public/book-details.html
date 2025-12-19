@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library | Book Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <div class="logo">
+        <a href="home.html">
+          <img src="assets/logo/logo2.jpg" alt="Smart Library Logo">
+        </a>
+        <span class="logo-text">Smart Library</span>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-icon" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+      <div class="container">
+        <!-- تفاصيل الكتاب الرئيسي (متاح) -->
+        <div class="details-layout">
+          <div class="details-image">
+            <img src="assets/image/Atomic.jpg" alt="Atomic Habits" width="150px">
+          </div>
+          <div class="details-info">
+            <h1 class="book-title">Atomic Habits</h1>
+            <p class="book-author">by James Clear</p>
+            <p class="book-desc">
+              Tiny Changes, Remarkable Results. An easy & proven way to build good habits & break bad ones.
+            </p>
+            <p><strong>ISBN:</strong> 978-0735211292</p>
+            <p><strong>Category:</strong> Self-Help</p>
+            <p><strong>Publisher:</strong> Avery</p>
+            <p><strong>Pages:</strong> 320</p>
+
+            <div class="book-status available">
+              <p><strong>Status:</strong> <span class="status-available">Available</span></p>
+            </div>
+
+            <div class="details-actions">
+              <button class="btn-primary" onclick="alert('Book reserved successfully!')">
+                Reserve Now
+              </button>
+              <button class="btn-outline" onclick="window.location.href='services.html'">
+                Back to Services
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- كتب مقترحة (بكل الحالات) -->
+        <section class="related-books">
+          <h2 class="related-title">You May Also Like</h2>
+          <div class="books-grid">
+            
+            <!-- كتاب 1: مش متاح (Issued) -->
+            <div class="related-book-card">
+              <div class="related-book-image">
+                <img src="assets/image/alchemist.jpg" alt="The Alchemist" width="150px">
+              </div>
+              <h3 class="related-book-title">The Alchemist</h3>
+              <p class="related-book-desc">A magical story about following your dreams.</p>
+              <div class="related-status issued">
+                <span class="status-issued">Currently Issued</span>
+              </div>
+              <button class="related-btn waitlist" onclick="alert('Added to waiting list!')">
+                Join Waiting List
+              </button>
+            </div>
+
+            <!-- كتاب 2: محجوز (Reserved) -->
+            <div class="related-book-card">
+              <div class="related-book-image">
+                <img src="assets/image/1984.jpg" alt="1984" width="150px">
+              </div>
+              <h3 class="related-book-title">1984</h3>
+              <p class="related-book-desc">A dystopian classic about truth and freedom.</p>
+              <div class="related-status reserved">
+                <span class="status-reserved">Reserved</span>
+              </div>
+              <button class="related-btn reserved-btn" disabled>
+                Not Available
+              </button>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2025 Smart Library. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library | Waiting List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="assets/logo/logo2.jpg" alt="Smart Library Logo">
+        </a>
+        <span class="logo-text">Smart Library</span>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="home.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-icon" id="menuToggle">☰</div>
+      </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+      <div class="container">
+        <h1 class="waiting-title">My Waiting List</h1>
+        <p class="waiting-desc">You'll be notified when these books become available.</p>
+
+        <!-- قائمة الانتظار -->
+        <div class="waiting-list">
+
+          <!-- كتاب لسه مش متاح -->
+          <div class="waiting-card">
+            <div class="waiting-image">
+              <img src="assets/image/alchemist.jpg" alt="The Alchemist">
+            </div>
+            <div class="waiting-info">
+              <h3 class="waiting-title-book">The Alchemist</h3>
+              <p class="waiting-author">by Paulo Coelho</p>
+              <p class="waiting-status"><strong>Status:</strong> <span class="status-issued">Still Issued</span></p>
+              <button class="waiting-btn" disabled>
+                Waiting...
+              </button>
+            </div>
+          </div>
+
+          <!-- كتاب صار متاح -->
+          <div class="waiting-card available-now">
+            <div class="waiting-image">
+              <img src="assets/image/1984.jpg" alt="1984">
+            </div>
+            <div class="waiting-info">
+              <h3 class="waiting-title-book">1984</h3>
+              <p class="waiting-author">by George Orwell</p>
+              <p class="waiting-status"><strong>Status:</strong> <span class="status-available">Available Now!</span></p>
+              <button class="waiting-btn reserve-btn" onclick="alert('Book reserved successfully!')">
+                Reserve Now
+              </button>
+            </div>
+          </div>
+
+          <!-- كتاب تاني لسه مش متاح -->
+          <div class="waiting-card">
+            <div class="waiting-image">
+              <img src="assets/image/to kill mockingbird.jpg" alt="To Kill a Mockingbird">
+            </div>
+            <div class="waiting-info">
+              <h3 class="waiting-title-book">To Kill a Mockingbird</h3>
+              <p class="waiting-author">by Harper Lee</p>
+              <p class="waiting-status"><strong>Status:</strong> <span class="status-issued">Still Issued</span></p>
+              <button class="waiting-btn" disabled>
+                Waiting...
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        
+        <div class="empty-waiting">
+          <p>Your waiting list is empty.</p>
+          <button class="btn-outline" onclick="window.location.href='services.html'">
+            Browse Books
+          </button>
+        </div>
+        
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2025 Smart Library. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Components | Smart Library UI</title>
+
+    <!-- LINK CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================================================
+     NAVBAR COMPONENT
+====================================================== -->
+<header class="header">
+    <div class="container nav-container">
+        
+        <h2 class="logo">Smart Library</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html" class="nav-link">Home</a></li>
+            <li><a href="search.html" class="nav-link">Books</a></li>
+            <li><a href="members.html" class="nav-link">Members</a></li>
+            <li><a href="reports.html" class="nav-link">Reports</a></li>
+        </ul>
+
+        <span class="menu-icon" id="menuBtn">☰</span>
+    </div>
+</header>
+
+
+
+<!-- ======================================================
+     HERO / HEADER SECTION
+====================================================== -->
+<section class="hero">
+    <div class="container">
+        <h1>Smart Library Components</h1>
+        <p>All reusable UI elements for your project</p>
+
+        <a class="btn-primary">Explore</a>
+    </div>
+</section>
+
+
+
+<!-- ======================================================
+     BUTTONS COMPONENT
+====================================================== -->
+<div class="container">
+    <h2 class="heading">Buttons</h2>
+
+    <button class="btn-primary">Primary Button</button>
+    <button class="btn-outline">Outline Button</button>
+</div>
+
+
+
+<!-- ======================================================
+     ALERTS COMPONENT
+====================================================== -->
+<div class="container">
+    <h2 class="heading">Alerts</h2>
+
+    <div class="card" style="background:#d1e7dd; color:#0f5132;">
+        ✔ Success! This is a success alert.
+    </div>
+
+    <div class="card" style="background:#fff3cd; color:#664d03;">
+        ⚠ Warning! Check this warning alert.
+    </div>
+
+    <div class="card" style="background:#f8d7da; color:#842029;">
+        ✖ Error! Something went wrong.
+    </div>
+</div>
+
+
+
+<!-- ======================================================
+     MODAL COMPONENT
+====================================================== -->
+<div class="container">
+    <h2 class="heading">Modal</h2>
+
+    <button class="btn-primary" onclick="openModal()">Open Modal</button>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h3>Modal Title</h3>
+            <p>This is a reusable modal component.</p>
+            <button class="btn-primary" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- ======================================================
+     BOOK CARD COMPONENT
+====================================================== -->
+<div class="container">
+    <h2 class="heading">Book Card</h2>
+
+    <div class="book-card">
+        <div>
+            <p class="book-title">Atomic Habits</p>
+            <p class="book-author">James Clear</p>
+        </div>
+
+        <button class="reserve-btn">View</button>
+    </div>
+</div>
+
+
+
+<!-- ======================================================
+     GENERIC CARD
+====================================================== -->
+<div class="container">
+    <h2 class="heading">Generic Card</h2>
+
+    <div class="card">
+        <h3>Card Title</h3>
+        <p>This is a reusable card component. Use it for anything.</p>
+    </div>
+</div>
+
+
+
+<!-- ======================================================
+     FAQ COMPONENT
+====================================================== -->
+<div class="container faq-section">
+    <h2 class="heading">FAQ</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">How do I reserve a book?</button>
+        <div class="faq-answer">Click the reserve button on book details.</div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Can I pay fines online?</button>
+        <div class="faq-answer">Yes, through the fines page.</div>
+    </div>
+</div>
+
+
+
+<!-- ======================================================
+     FOOTER COMPONENT
+====================================================== -->
+<footer class="footer">
+    <p>© 2025 Smart Library — All Rights Reserved.</p>
+</footer>
+
+
+
+<!-- JS FILE -->
+<script src="main.js"></script>
+
+</body>
+</html>
